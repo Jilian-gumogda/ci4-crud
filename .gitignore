@@ -6,7 +6,10 @@
 .DS_Store
 .AppleDouble
 .LSOverride
-
+/vendor/
+/.env
+/writable/
+/node_modules/
 # OS X Thumbnails
 ._*
 
